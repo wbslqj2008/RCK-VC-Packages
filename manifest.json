@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-24T07:55:44Z",
+  "updatedAt": "2026-12-04T01:39:00Z",
   "packages": [
     {
       "id": "rck.codelens",
@@ -219,6 +219,17 @@
       ],
       "versions": [
         {
+          "version": "3.1.1",
+          "contentFiles": [
+            {
+              "destination": "vcRoot/Plugin.RCKAddonManager.dll",
+              "sha256": "40738FC66660DF818A62D97C54319040326F4BFB5EEA3F6D964A673A9A3788AB"
+            }
+          ],
+          "mainDll": "Plugin.RCKAddonManager.dll",
+          "mainDllSha256": "40738FC66660DF818A62D97C54319040326F4BFB5EEA3F6D964A673A9A3788AB"
+        },
+        {
           "version": "3.1.0",
           "contentFiles": [
             {
@@ -391,12 +402,12 @@
       "id": "rck.coiltrace",
       "name": "RCK CoilTrace",
       "type": "addon",
-      "version": "2.4.0",
+      "version": "2.5.0",
       "description": "PLC 프로그램 분석 : LS XG5000(XGK·XGB·XGI)·미쓰비시 GX Works2,3",
-      "downloadUrl": "https://github.com/wbslqj2008/RCK-VC-Packages/releases/download/auto-44457852491-1/rck.coiltrace-2.4.0.zip",
-      "sha256": "42EEA5DCC992254E1A180F9D0D1E55FCAF1C09A728F00CFB9D7247BF719074AD",
-      "contentSha256": "E63E779E5D1CF46DF1DE251287AFE961936EF6581EE5DBFE97C2FF48EA59E8DB",
-      "publishedAt": "2026-11-19T04:22:32Z",
+      "downloadUrl": "https://github.com/wbslqj2008/RCK-VC-Packages/releases/download/auto-47245211672-1/rck.coiltrace-2.5.0.zip",
+      "sha256": "216495F63D1FECEB17D628188C1963A36BD7F5DC5E84A20DD4AA689AB4994714",
+      "contentSha256": "6EFC26EAAFDF9D705450DB4B91CD788D6BDDAD99C9F16BC1FDB342E7D4CE97C2",
+      "publishedAt": "2026-12-04T01:39:00Z",
       "archiveType": "zip",
       "restartRequired": true,
       "systemPackage": false,
@@ -405,7 +416,7 @@
         "5.1"
       ],
       "releaseNotes": [
-        "변경파일 읽는 로직 추가"
+        "바뀐 점 비교: 래더 그림에 신호 이름 표시, 바뀐 입출력마다 쓰는 프로그램과 줄 번호 표시(Excel 포함)"
       ],
       "contentFiles": [
         {
@@ -414,11 +425,11 @@
         },
         {
           "destination": "vcRoot/Plugin.RCK.CoilTrace.dll",
-          "sha256": "DED7C95061CFEAF90ABB7A9F69D9EDAF76B7CE496E956B7F93270B3E4EF11610"
+          "sha256": "B662B80D5C80CA16E8882EC43130A98075D5E5342D176D0DD7007B97E2DE4208"
         },
         {
           "destination": "vcRoot/RCKCoilTrace/CoilTrace.Engine.exe",
-          "sha256": "4F60C500EFFA52A548088DD8270738A45BCCF5A01A87A3F76D8DB3F3AD2D2EC5"
+          "sha256": "A14CC081E0045C9A08366A86C68F3013B7AD5E8B051A40D3F64E0746ED56FA73"
         }
       ],
       "versions": [
@@ -576,7 +587,7 @@
         }
       ],
       "mainDll": "Plugin.RCK.CoilTrace.dll",
-      "mainDllSha256": "DED7C95061CFEAF90ABB7A9F69D9EDAF76B7CE496E956B7F93270B3E4EF11610",
+      "mainDllSha256": "B662B80D5C80CA16E8882EC43130A98075D5E5342D176D0DD7007B97E2DE4208",
       "developer": "오대영 주임"
     },
     {

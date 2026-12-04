@@ -3,7 +3,7 @@
   "id": "rck.coiltrace",
   "name": "RCK CoilTrace",
   "type": "addon",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "description": "PLC 프로그램 분석 : LS XG5000(XGK·XGB·XGI)·미쓰비시 GX Works2,3",
   "developer": "오대영 주임",
   "mainDll": "Plugin.RCK.CoilTrace.dll",
@@ -28,11 +28,6 @@
     }
   ],
   "releaseNotes": [
-    "변경파일 읽는 로직 추가"
-  ],
-  "publishRequest": {
-    "bump": "minor",
-    "notes": "바뀐 점 비교: 래더 그림에 신호 이름 표시, 바뀐 입출력마다 쓰는 프로그램과 줄 번호 표시(Excel 포함)",
-    "requestedBy": "wbslqj2008"
-  }
+    "바뀐 점 비교: 래더 그림에 신호 이름 표시, 바뀐 입출력마다 쓰는 프로그램과 줄 번호 표시(Excel 포함)"
+  ]
 }
