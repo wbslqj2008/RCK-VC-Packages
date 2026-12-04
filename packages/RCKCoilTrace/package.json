@@ -29,5 +29,10 @@
   ],
   "releaseNotes": [
     "변경파일 읽는 로직 추가"
-  ]
+  ],
+  "publishRequest": {
+    "bump": "minor",
+    "notes": "바뀐 점 비교: 래더 그림에 신호 이름 표시, 바뀐 입출력마다 쓰는 프로그램과 줄 번호 표시(Excel 포함)",
+    "requestedBy": "wbslqj2008"
+  }
 }
