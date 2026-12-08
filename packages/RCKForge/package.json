@@ -3,7 +3,7 @@
   "id": "rck.rckforge",
   "name": "RCK Forge",
   "type": "addon",
-  "version": "3.1.0",
+  "version": "3.1.1",
   "description": "5.1 마이그레이션",
   "mainDll": "Plugin.RCK.Forge.dll",
   "restartRequired": true,
@@ -13,9 +13,7 @@
     "5.1"
   ],
   "releaseNotes": [
-    "단면(SEC) 기능 추가: 작업평면을 클릭하면 닿는 모든 모델의 단면 외형선과 크기 치수(가로·세로·지름)를 자동 표기",
-    "형상투영(PROJ)을 모든 VC 모델(로봇·컨베이어·CAD)의 모서리/면으로 확장, 투영한 VC 모델도 CUT/PP로 자르기",
-    "직사각형 Ortho 문제, 솔리드 이동/실행취소, 블록·스냅·스윕·모깎기 중 점 잡기, DIMDEC 적용 문제 수정"
+    "RCK Forge: 단면(SEC) 기능 추가, 형상투영 확장(VC 모델 투영 -> CUT/PP), 직사각형 Ortho 등 수정"
   ],
   "files": [
     {
