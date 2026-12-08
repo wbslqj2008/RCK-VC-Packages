@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T01:39:00Z",
+  "updatedAt": "2026-12-08T06:34:13Z",
   "packages": [
     {
       "id": "rck.codelens",
@@ -433,6 +433,25 @@
         }
       ],
       "versions": [
+        {
+          "version": "2.5.0",
+          "contentFiles": [
+            {
+              "destination": "vcRoot/Icons/rckCoilTrace.svg",
+              "sha256": "9D9354FA6BA97A94FBC8F8B16080167591472AC9B44C5D2D41966F2A00D3857B"
+            },
+            {
+              "destination": "vcRoot/Plugin.RCK.CoilTrace.dll",
+              "sha256": "B662B80D5C80CA16E8882EC43130A98075D5E5342D176D0DD7007B97E2DE4208"
+            },
+            {
+              "destination": "vcRoot/RCKCoilTrace/CoilTrace.Engine.exe",
+              "sha256": "A14CC081E0045C9A08366A86C68F3013B7AD5E8B051A40D3F64E0746ED56FA73"
+            }
+          ],
+          "mainDll": "Plugin.RCK.CoilTrace.dll",
+          "mainDllSha256": "B662B80D5C80CA16E8882EC43130A98075D5E5342D176D0DD7007B97E2DE4208"
+        },
         {
           "version": "2.4.0",
           "contentFiles": [
@@ -3186,12 +3205,12 @@
       "id": "rck.rckstudio",
       "name": "RCKStudio",
       "type": "addon",
-      "version": "4.1.1",
+      "version": "4.1.2",
       "description": "VC 최적화 Python IDE",
-      "downloadUrl": "https://github.com/wbslqj2008/RCK-VC-Packages/releases/download/auto-44442191386-1/rck.rckstudio-4.1.1.zip",
-      "sha256": "15C5B884A33B6F1D6F20572E744B37207E3576D123E65DF04FDB9D85DB25E9F8",
-      "contentSha256": "05BB9FFE47BB288CEF0965B2E665F92CD9A5BCC7FC661FACE3370348BA6481E3",
-      "publishedAt": "2026-11-19T02:09:25Z",
+      "downloadUrl": "https://github.com/wbslqj2008/RCK-VC-Packages/releases/download/auto-48003279969-1/rck.rckstudio-4.1.2.zip",
+      "sha256": "36B8AE73FA44C586AEEFFBDF39DB90D416AF768D2A374389798E4CEAE5C7944C",
+      "contentSha256": "E3D8F300ABBCB504ABD1F7D6A5489D2051360F764A69ABF28E02F9BB3D58ED9D",
+      "publishedAt": "2026-12-08T06:34:13Z",
       "archiveType": "zip",
       "restartRequired": true,
       "systemPackage": false,
@@ -3200,7 +3219,7 @@
         "5.1"
       ],
       "releaseNotes": [
-        "스테이트먼트 고도화 (reBacking)"
+        "RCKStudio: 테마 6종 화면 틀 개편 (스카이 기본)"
       ],
       "contentFiles": [
         {
@@ -3213,7 +3232,7 @@
         },
         {
           "destination": "vcRoot/Plugin.RCKStudio.dll",
-          "sha256": "67D77554D367C399CA789FE723DB1B6C358A835F1351488F3264D7CA5EDEAB76"
+          "sha256": "C503F69F3997E1F6184D56346B48CD1C5339599A567255F98329C62546402100"
         },
         {
           "destination": "vcRoot/log4net.dll",
@@ -3826,7 +3845,7 @@
         }
       ],
       "mainDll": "Plugin.RCKStudio.dll",
-      "mainDllSha256": "67D77554D367C399CA789FE723DB1B6C358A835F1351488F3264D7CA5EDEAB76"
+      "mainDllSha256": "C503F69F3997E1F6184D56346B48CD1C5339599A567255F98329C62546402100"
     },
     {
       "id": "rck.shortcut",

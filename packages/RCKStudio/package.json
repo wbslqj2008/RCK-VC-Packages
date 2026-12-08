@@ -3,7 +3,7 @@
   "id": "rck.rckstudio",
   "name": "RCKStudio",
   "type": "addon",
-  "version": "4.1.1",
+  "version": "4.1.2",
   "description": "VC 최적화 Python IDE",
   "restartRequired": true,
   "systemPackage": false,
@@ -12,7 +12,7 @@
     "5.1"
   ],
   "releaseNotes": [
-    "스테이트먼트 고도화 (reBacking)"
+    "RCKStudio: 테마 6종 화면 틀 개편 (스카이 기본)"
   ],
   "files": [
     {
