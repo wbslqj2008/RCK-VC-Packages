@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T06:34:13Z",
+  "updatedAt": "2026-12-08T08:21:43Z",
   "packages": [
     {
       "id": "rck.codelens",
@@ -3205,12 +3205,12 @@
       "id": "rck.rckstudio",
       "name": "RCKStudio",
       "type": "addon",
-      "version": "4.1.2",
+      "version": "4.1.3",
       "description": "VC 최적화 Python IDE",
-      "downloadUrl": "https://github.com/wbslqj2008/RCK-VC-Packages/releases/download/auto-48003279969-1/rck.rckstudio-4.1.2.zip",
-      "sha256": "36B8AE73FA44C586AEEFFBDF39DB90D416AF768D2A374389798E4CEAE5C7944C",
-      "contentSha256": "E3D8F300ABBCB504ABD1F7D6A5489D2051360F764A69ABF28E02F9BB3D58ED9D",
-      "publishedAt": "2026-12-08T06:34:13Z",
+      "downloadUrl": "https://github.com/wbslqj2008/RCK-VC-Packages/releases/download/auto-48018814307-1/rck.rckstudio-4.1.3.zip",
+      "sha256": "60968410FF36AD4076CF480B6088C5F0F8897CE1F5CEAB61BC8040A92B0B9E72",
+      "contentSha256": "19DB4C50BD66EE2AE82AFD3257E64BB038F14F0CD731B569F45699F0E4140234",
+      "publishedAt": "2026-12-08T08:21:43Z",
       "archiveType": "zip",
       "restartRequired": true,
       "systemPackage": false,
@@ -3219,7 +3219,7 @@
         "5.1"
       ],
       "releaseNotes": [
-        "RCKStudio: 테마 6종 화면 틀 개편 (스카이 기본)"
+        "RCKStudio: 단축키 입력칸 캡처 방식 수정, 툴팁에 설정된 단축키 표시"
       ],
       "contentFiles": [
         {
@@ -3232,7 +3232,7 @@
         },
         {
           "destination": "vcRoot/Plugin.RCKStudio.dll",
-          "sha256": "C503F69F3997E1F6184D56346B48CD1C5339599A567255F98329C62546402100"
+          "sha256": "F03FA0DA24184CE83A226B61D5048C435B3EDDFA6E5B8165C8670DB1E72933A8"
         },
         {
           "destination": "vcRoot/log4net.dll",
@@ -3244,6 +3244,33 @@
         }
       ],
       "versions": [
+        {
+          "version": "4.1.2",
+          "contentFiles": [
+            {
+              "destination": "vcRoot/AvalonDock.dll",
+              "sha256": "A00406D3D5DEABB74F41535C21CE0548E21C7C9315DADB895736096020E81849"
+            },
+            {
+              "destination": "vcRoot/ICSharpCode.AvalonEdit.dll",
+              "sha256": "B0032716709359F7361D5A2DDC8E2AD457A1448A093FB4900E0336312B0A10C7"
+            },
+            {
+              "destination": "vcRoot/Plugin.RCKStudio.dll",
+              "sha256": "C503F69F3997E1F6184D56346B48CD1C5339599A567255F98329C62546402100"
+            },
+            {
+              "destination": "vcRoot/log4net.dll",
+              "sha256": "9A6615AE2C1C434E178E8C9FA755B0127085AA4F6F2FD60E80622E13EE5396D0"
+            },
+            {
+              "destination": "vcRoot/Plugin.RCKStudio.dll.config",
+              "sha256": "579A76A5D3F296A2ADF7AE010CED17972DED3ABC0779F2525FE179EA0293FAF6"
+            }
+          ],
+          "mainDll": "Plugin.RCKStudio.dll",
+          "mainDllSha256": "C503F69F3997E1F6184D56346B48CD1C5339599A567255F98329C62546402100"
+        },
         {
           "version": "4.1.1",
           "contentFiles": [
@@ -3845,7 +3872,7 @@
         }
       ],
       "mainDll": "Plugin.RCKStudio.dll",
-      "mainDllSha256": "C503F69F3997E1F6184D56346B48CD1C5339599A567255F98329C62546402100"
+      "mainDllSha256": "F03FA0DA24184CE83A226B61D5048C435B3EDDFA6E5B8165C8670DB1E72933A8"
     },
     {
       "id": "rck.shortcut",
