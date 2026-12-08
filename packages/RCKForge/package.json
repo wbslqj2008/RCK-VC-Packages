@@ -13,7 +13,9 @@
     "5.1"
   ],
   "releaseNotes": [
-    "HELIX (나선), SWEEP (스윕) 기능 추가"
+    "단면(SEC) 기능 추가: 작업평면을 클릭하면 닿는 모든 모델의 단면 외형선과 크기 치수(가로·세로·지름)를 자동 표기",
+    "형상투영(PROJ)을 모든 VC 모델(로봇·컨베이어·CAD)의 모서리/면으로 확장, 투영한 VC 모델도 CUT/PP로 자르기",
+    "직사각형 Ortho 문제, 솔리드 이동/실행취소, 블록·스냅·스윕·모깎기 중 점 잡기, DIMDEC 적용 문제 수정"
   ],
   "files": [
     {
@@ -371,6 +373,10 @@
     {
       "source": "payload/Icons/rckForgeSweep.svg",
       "destination": "vcRoot/Icons/rckForgeSweep.svg"
+    },
+    {
+      "source": "payload/Icons/rckForgeSection.svg",
+      "destination": "vcRoot/Icons/rckForgeSection.svg"
     }
   ]
 }
