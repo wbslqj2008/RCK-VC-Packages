@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "rck.shapecut",
+  "name": "Shape Cut",
+  "type": "addon",
+  "version": "1.0.0",
+  "description": "3D 화면에서 고른 위치의 단면과 치수 보기",
+  "mainDll": "Plugin.RCK.ShapeCut.dll",
+  "restartRequired": true,
+  "systemPackage": false,
+  "vcVersions": [
+    "5.1"
+  ],
+  "releaseNotes": [
+    "최초 등록"
+  ],
+  "files": [
+    {
+      "source": "payload/Plugin.RCK.ShapeCut.dll",
+      "destination": "vcRoot/Plugin.RCK.ShapeCut.dll"
+    },
+    {
+      "source": "payload/Icons/rckShapeCut.svg",
+      "destination": "vcRoot/Icons/rckShapeCut.svg"
+    }
+  ]
+}
