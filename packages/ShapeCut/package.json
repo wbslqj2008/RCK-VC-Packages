@@ -23,5 +23,10 @@
       "source": "payload/Icons/rckShapeCut.svg",
       "destination": "vcRoot/Icons/rckShapeCut.svg"
     }
-  ]
+  ],
+  "publishRequest": {
+    "bump": "major",
+    "notes": "엑셀 리포트 기능 추가",
+    "requestedBy": "wbslqj2008"
+  }
 }
