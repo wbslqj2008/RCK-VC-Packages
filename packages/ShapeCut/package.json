@@ -3,7 +3,7 @@
   "id": "rck.shapecut",
   "name": "Shape Cut",
   "type": "addon",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "3D 화면에서 고른 위치의 단면과 치수 보기",
   "mainDll": "Plugin.RCK.ShapeCut.dll",
   "restartRequired": true,
@@ -12,7 +12,7 @@
     "5.1"
   ],
   "releaseNotes": [
-    "Shape Cut: 최초 등록 (단면과 치수 보기)"
+    "엑셀 리포트 기능 추가"
   ],
   "files": [
     {
@@ -23,10 +23,5 @@
       "source": "payload/Icons/rckShapeCut.svg",
       "destination": "vcRoot/Icons/rckShapeCut.svg"
     }
-  ],
-  "publishRequest": {
-    "bump": "major",
-    "notes": "엑셀 리포트 기능 추가",
-    "requestedBy": "wbslqj2008"
-  }
+  ]
 }

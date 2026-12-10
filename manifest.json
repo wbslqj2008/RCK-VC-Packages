@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T01:33:51Z",
+  "updatedAt": "2026-12-10T06:39:13Z",
   "packages": [
     {
       "id": "rck.codelens",
@@ -4276,12 +4276,12 @@
       "id": "rck.shapecut",
       "name": "Shape Cut",
       "type": "addon",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "description": "3D 화면에서 고른 위치의 단면과 치수 보기",
-      "downloadUrl": "https://github.com/wbslqj2008/RCK-VC-Packages/releases/download/auto-48205866826-1/rck.shapecut-1.0.0.zip",
-      "sha256": "2A072BFA7E93931B84BCCD73EE8B2C76153E96F09C9520FEC72EF3CEDE03CF6D",
-      "contentSha256": "9FB7083CBA49241205EC0D9E735F6547287E2A09F18890A7129756D4A15F4E49",
-      "publishedAt": "2026-12-09T01:33:51Z",
+      "downloadUrl": "https://github.com/wbslqj2008/RCK-VC-Packages/releases/download/auto-48489067063-1/rck.shapecut-2.0.0.zip",
+      "sha256": "4F489C450595DEF13E03B0AFD339DC305ED82BFA4F4212B3E68359FAAF123381",
+      "contentSha256": "38D152C2D062BF2ACC2884457D68E63ED32B37A2FFE15489FEE0451D15DCB096",
+      "publishedAt": "2026-12-10T06:39:13Z",
       "archiveType": "zip",
       "restartRequired": true,
       "systemPackage": false,
@@ -4289,21 +4289,37 @@
         "5.1"
       ],
       "releaseNotes": [
-        "Shape Cut: 최초 등록 (단면과 치수 보기)"
+        "엑셀 리포트 기능 추가"
       ],
       "contentFiles": [
         {
           "destination": "vcRoot/Plugin.RCK.ShapeCut.dll",
-          "sha256": "399969B93ABFFFB8D0EBD93EA2579BA02D14097FE7F70915ACBB4369A86B1FD4"
+          "sha256": "AAED573536493509E05517278E577BF701916A7F7A73499A03D4E4DCEA3ED0F7"
         },
         {
           "destination": "vcRoot/Icons/rckShapeCut.svg",
           "sha256": "FF6ACAB312A1F3EB64D9DC8FEBEBDCE7930185D80E37BA839DE035773BA012A8"
         }
       ],
-      "versions": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "contentFiles": [
+            {
+              "destination": "vcRoot/Plugin.RCK.ShapeCut.dll",
+              "sha256": "399969B93ABFFFB8D0EBD93EA2579BA02D14097FE7F70915ACBB4369A86B1FD4"
+            },
+            {
+              "destination": "vcRoot/Icons/rckShapeCut.svg",
+              "sha256": "FF6ACAB312A1F3EB64D9DC8FEBEBDCE7930185D80E37BA839DE035773BA012A8"
+            }
+          ],
+          "mainDll": "Plugin.RCK.ShapeCut.dll",
+          "mainDllSha256": "399969B93ABFFFB8D0EBD93EA2579BA02D14097FE7F70915ACBB4369A86B1FD4"
+        }
+      ],
       "mainDll": "Plugin.RCK.ShapeCut.dll",
-      "mainDllSha256": "399969B93ABFFFB8D0EBD93EA2579BA02D14097FE7F70915ACBB4369A86B1FD4"
+      "mainDllSha256": "AAED573536493509E05517278E577BF701916A7F7A73499A03D4E4DCEA3ED0F7"
     },
     {
       "id": "rck.shortcut",
