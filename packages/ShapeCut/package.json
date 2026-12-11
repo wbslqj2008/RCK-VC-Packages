@@ -23,5 +23,10 @@
       "source": "payload/Icons/rckShapeCut.svg",
       "destination": "vcRoot/Icons/rckShapeCut.svg"
     }
-  ]
+  ],
+  "publishRequest": {
+    "bump": "minor",
+    "notes": "엔드이펙터만 잡을 수 있도록 변경, 사진 렌더링 방식 수정",
+    "requestedBy": "wbslqj2008"
+  }
 }
